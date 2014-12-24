@@ -38,4 +38,6 @@ Mockup με χρήση υπηρεσία whiteboardfox.com
 Η δυναμική της ομάδας εκτιμείται ως εξής: Σε κάθε "ιστορία" αναθέτονται βαθμοί ανάλογα με το χρόνο που εκτιμάται ότι χρειάζεται να υλοποιηθεί. Η κλίμακα μπορεί να είναι 1,2,3 είτε σειρά Fibonacci 1,2,3,5,8, η οποία προσφέρει μια καλύτερη ιεράρχηση. Όσο πιο περισσότερο χρόνο χρειάζεται να υλοποιηθεί τόσο πιο μεγάλος βαθμός. Η δυναμική της ομάδας ισούτε με το μέσο όρο αθροισμάτων των βαθμών που υλοποιηθηκαν ανα εβδομάδα.
 
 
-Πηγή: [Engineering Software as a Service: An Agile Approach Using Cloud Computing](http://www.saasbook.info/)
+Πηγές
+[Engineering Software as a Service: An Agile Approach Using Cloud Computing](http://www.saasbook.info/)
+[The Cucumber Book: Behaviour-Driven Development for Testers and Developers](https://pragprog.com/book/hwcuc/the-cucumber-book)
